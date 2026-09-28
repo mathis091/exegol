@@ -45,7 +45,7 @@ nmap 10.10.0.60  →  21/ftp (anonyme) + 22/ssh
 - Reconstruction de données **désordonnées** (tri par indice de clé)
 - Analyse de **bytecode Python compilé** (`.pyc`) et de la sérialisation **marshal**
 - Reconnaissance d'un `.pyc` **corrompu** (magic altéré, insertions anti-reverse)
-- Crypto : `bytes_to_long` / `long_to_bytes` — encodage texte↔entier
+- Crypto : `bytes_to_long` / `long_to_bytes` - encodage texte↔entier
 - Énumération de ports locaux (`ss -tlnp`)
 
 ## Outils utilisés
@@ -156,7 +156,7 @@ pass = I_will_kill_odin_during_ragnarok
 ```
 
 > (Pour l'étape (c) on fait bien un `pickle.load` cette fois, car `pickletools.dis`
-> a confirmé qu'il n'y a que des données — aucun opcode d'exécution.)
+> a confirmé qu'il n'y a que des données - aucun opcode d'exécution.)
 
 ### d) Connexion SSH
 
@@ -205,7 +205,7 @@ Ici, dump hex : magic = `55 0d 0d 0a` → **corrompu**. En plus, des octets para
 (`pycdc`, `decompyle3`) plantent. C'est de l'**anti-reversing** volontaire.
 
 > Réparer juste le magic **ne suffit pas** sur ce fichier (il y a aussi les insertions
-> et les bits REF). Inutile de tout réparer — voir étape 5.
+> et les bits REF). Inutile de tout réparer - voir étape 5.
 
 ---
 
