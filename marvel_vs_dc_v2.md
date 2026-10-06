@@ -1,6 +1,6 @@
 # Marvel vs DC
 
-- **Catégorie :** Web
+- **Catégorie :** Injection
 - **Difficulté :** medium
 - **Cible :** `10.10.0.39:80` (`superheroes`)
 - **Objectif :** récupérer le `user.txt` **puis** le `root.txt`
