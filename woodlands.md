@@ -358,7 +358,7 @@ cat user.txt
 uid=1000(marquise) gid=1000(marquise) groups=1000(marquise)
 woodlands
 -rw-r--r-- 1 marquise marquise ... user.txt
-EPI{...}
+EPI{********}
 ```
 
 🏁 **Challenge validé.**
